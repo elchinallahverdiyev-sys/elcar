@@ -20,6 +20,7 @@ export const navigations = () => {
       path: "/about",
       about: { path: "/about" },
       services: { path: "/services" },
+      careers: { path: "/careers" },
       contact: { path: "/contact" },
     },
   }
@@ -57,6 +58,7 @@ export const navigations = () => {
         subItems: [
           { name: "Haqqımızda", href: routes.ourCompany.about.path },
           { name: "Quraşdırma və Servis", href: routes.ourCompany.services.path },
+          { name: "Vakansiyalar", href: routes.ourCompany.careers.path },
           { name: "Əlaqə", href: routes.ourCompany.contact.path },
         ],
       },
@@ -92,6 +94,7 @@ export const navigations = () => {
         subItems: [
           { name: "About Us", href: routes.ourCompany.about.path },
           { name: "Installation & Service", href: routes.ourCompany.services.path },
+          { name: "Careers", href: routes.ourCompany.careers.path },
           { name: "Contact", href: routes.ourCompany.contact.path },
         ],
       },
@@ -127,6 +130,7 @@ export const navigations = () => {
         subItems: [
           { name: "О нас", href: routes.ourCompany.about.path },
           { name: "Монтаж и сервис", href: routes.ourCompany.services.path },
+          { name: "Вакансии", href: routes.ourCompany.careers.path },
           { name: "Контакты", href: routes.ourCompany.contact.path },
         ],
       },

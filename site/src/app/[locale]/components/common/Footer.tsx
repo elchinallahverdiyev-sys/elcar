@@ -56,6 +56,11 @@ const Footer = async () => {
               </Link>
             </li>
             <li>
+              <Link href="/careers" className="hover:underline">
+                {p("careers")}
+              </Link>
+            </li>
+            <li>
               <Link href="/contact" className="hover:underline">
                 {p("contact")}
               </Link>
