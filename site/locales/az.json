@@ -6,7 +6,8 @@
     "blog": "Bloq",
     "ourCompany": "Şirkətimiz",
     "about": "Haqqımızda",
-    "contact": "Əlaqə"
+    "contact": "Əlaqə",
+    "careers": "Vakansiyalar"
   },
   "header": {
     "title": "Enerji Həlləri",
@@ -597,6 +598,72 @@
       "location": {
         "q": "Bakıdan kənarda da işləyirsiniz?",
         "a": "Ünvanı sorğuda yazın, imkanı və şərtləri sizinlə dəqiqləşdirək."
+      }
+    }
+  },
+  "careers": {
+    "title": "Vakansiyalar",
+    "subtitle": "ELCAR elektromobil şarj avadanlığı, günəş enerjisi və enerji saxlama sistemləri üzərində işləyir. Komandamızı genişləndiririk və aşağıdakı vəzifələr üzrə əməkdaş axtarırıq.",
+    "seo": {
+      "title": "Vakansiyalar — Elektrik, Satış, Alternativ Enerji",
+      "description": "ELCAR-da iş: elektrik, satış mütəxəssisi və alternativ enerji mütəxəssisi vakansiyaları. Bakı. Müraciət WhatsApp və ya e-poçt ilə."
+    },
+    "location": "Bakı",
+    "duties": "Vəzifələr",
+    "requirements": "Tələblər",
+    "apply": "WhatsApp ilə müraciət et",
+    "whatsapp-message": "Salam, \"{job}\" vakansiyası üçün müraciət etmək istəyirəm.",
+    "how-title": "Necə müraciət etməli",
+    "how-text": "Vakansiyanın altındakı düymə ilə WhatsApp-da bizə yazın və ya CV-nizi e-poçtla göndərin. Mövzuda vəzifənin adını qeyd edin.",
+    "email-subject": "Vakansiya müraciəti",
+    "jobs": {
+      "electrician": {
+        "title": "Elektrik",
+        "summary": "Şarj stansiyaları və günəş sistemlərinin obyektdə quraşdırılması və servisi.",
+        "duties": [
+          "Şarj stansiyalarının, günəş panellərinin və invertorların quraşdırılması və qoşulması",
+          "Obyektdə elektrik xəttinin və qoruma avadanlığının yoxlanması",
+          "Servis işləri və nasazlıqların aradan qaldırılması",
+          "Görülən işlərin sənədləşdirilməsi"
+        ],
+        "requirements": [
+          "Elektrik sahəsində təhsil və ya iş təcrübəsi",
+          "Elektrik təhlükəsizliyi qaydalarını bilmək",
+          "Elektrik sxemlərini oxumaq bacarığı",
+          "Sürücülük vəsiqəsi üstünlükdür"
+        ]
+      },
+      "sales": {
+        "title": "Satış mütəxəssisi",
+        "summary": "Müştərilərlə işləmək və ehtiyaclarına uyğun avadanlıq seçmək.",
+        "duties": [
+          "Telefon, WhatsApp və saytdan gələn sorğulara cavab vermək",
+          "Müştərinin ehtiyacına görə məhsul seçmək və təklif hazırlamaq",
+          "Müştəri bazasını aparmaq",
+          "Sifarişin icrasını izləmək"
+        ],
+        "requirements": [
+          "Satış və ya müştəri xidməti təcrübəsi",
+          "Texniki məhsulları öyrənməyə maraq",
+          "Rus və ya ingilis dilini bilmək üstünlükdür",
+          "Ofis proqramları ilə işləmək bacarığı"
+        ]
+      },
+      "renewable": {
+        "title": "Alternativ enerji mütəxəssisi",
+        "summary": "Günəş enerjisi və enerji saxlama sistemlərinin layihələndirilməsi və texniki dəstəyi.",
+        "duties": [
+          "Günəş və batareya sistemləri üçün hesablama və layihələndirmə",
+          "Panel, invertor və batareya seçimi",
+          "Quraşdırma işlərinə texniki nəzarət",
+          "Müştərilərə texniki məsləhət vermək"
+        ],
+        "requirements": [
+          "Elektrik, energetika və ya oxşar sahədə təhsil",
+          "Günəş və ya enerji saxlama sistemləri ilə iş təcrübəsi",
+          "Texniki sənədləri oxumaq bacarığı",
+          "PVsyst və ya oxşar proqramı bilmək üstünlükdür"
+        ]
       }
     }
   }

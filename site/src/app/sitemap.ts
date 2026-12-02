@@ -21,6 +21,7 @@ const STATIC_PATHS = [
   "/solar-calculator",
   "/charger-guide",
   "/services",
+  "/careers",
   "/blog",
   "/about",
   "/contact",

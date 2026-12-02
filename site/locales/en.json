@@ -6,7 +6,8 @@
     "blog": "Blog",
     "ourCompany": "Our Company",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "careers": "Careers"
   },
   "header": {
     "title": "Energy Solutions",
@@ -597,6 +598,72 @@
       "location": {
         "q": "Do you work outside Baku?",
         "a": "Write the address in your request and we will confirm the options and terms with you."
+      }
+    }
+  },
+  "careers": {
+    "title": "Careers",
+    "subtitle": "ELCAR works with EV charging equipment, solar energy and energy storage systems. We are growing our team and looking for people for the roles below.",
+    "seo": {
+      "title": "Careers — Electrician, Sales, Renewable Energy",
+      "description": "Jobs at ELCAR: electrician, sales specialist and renewable energy specialist. Baku. Apply via WhatsApp or email."
+    },
+    "location": "Baku",
+    "duties": "Responsibilities",
+    "requirements": "Requirements",
+    "apply": "Apply via WhatsApp",
+    "whatsapp-message": "Hello, I would like to apply for the \"{job}\" position.",
+    "how-title": "How to apply",
+    "how-text": "Message us on WhatsApp with the button under the role, or send your CV by email. Please put the role name in the subject.",
+    "email-subject": "Job application",
+    "jobs": {
+      "electrician": {
+        "title": "Electrician",
+        "summary": "On-site installation and service of charging stations and solar systems.",
+        "duties": [
+          "Installing and connecting charging stations, solar panels and inverters",
+          "Checking the site's electrical supply and protection devices",
+          "Service work and troubleshooting",
+          "Documenting completed work"
+        ],
+        "requirements": [
+          "Education or work experience in electrical work",
+          "Knowledge of electrical safety rules",
+          "Ability to read wiring diagrams",
+          "A driving licence is an advantage"
+        ]
+      },
+      "sales": {
+        "title": "Sales specialist",
+        "summary": "Working with customers and choosing equipment that fits their needs.",
+        "duties": [
+          "Answering enquiries by phone, WhatsApp and from the website",
+          "Selecting products for the customer's needs and preparing offers",
+          "Maintaining the customer base",
+          "Following orders through to completion"
+        ],
+        "requirements": [
+          "Experience in sales or customer service",
+          "Interest in learning technical products",
+          "Russian or English is an advantage",
+          "Ability to work with office software"
+        ]
+      },
+      "renewable": {
+        "title": "Renewable energy specialist",
+        "summary": "Design and technical support for solar and energy storage systems.",
+        "duties": [
+          "Sizing and designing solar and battery systems",
+          "Selecting panels, inverters and batteries",
+          "Technical supervision of installation work",
+          "Giving customers technical advice"
+        ],
+        "requirements": [
+          "Education in electrical engineering, power engineering or a related field",
+          "Experience with solar or energy storage systems",
+          "Ability to read technical documentation",
+          "Knowledge of PVsyst or similar software is an advantage"
+        ]
       }
     }
   }
