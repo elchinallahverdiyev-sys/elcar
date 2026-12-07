@@ -6,6 +6,7 @@ export const enum ProductEnum {
     EnergyStorage = "energy-storage",
     Inverters = "inverters",
     InsulationCleaning = "insulation-cleaning",
+    SmartIrrigation = "smart-irrigation",
     Laser = "laser-equipment",
 }
 
@@ -17,5 +18,6 @@ export const enum CategoryEnum {
     EnergyStorage = "energy-storage",
     Inverters = "inverters",
     InsulationCleaning = "insulation-cleaning",
+    SmartIrrigation = "smart-irrigation",
     Laser = "laser-equipment",
 }

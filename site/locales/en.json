@@ -298,6 +298,17 @@
         "description": "CHAOTUO insulation cleaning tools and DCT686 cleaning fluids for switchgear, transformers and substation equipment."
       }
     },
+    "smart-irrigation": {
+      "name": "Smart Irrigation",
+      "short": "LoRaWAN valve controllers and gateways for controlling drip irrigation by phone and sensor.",
+      "title": "Smart Irrigation: LoRaWAN Valve Controllers and Gateways",
+      "subtitle": "Equipment to automate an existing drip irrigation system: controllers that open and close solenoid valves remotely, and LoRaWAN gateways that connect them to the internet. Each project is planned around the field size, number of zones and 4G coverage.",
+      "all-products": "All Smart Irrigation Equipment",
+      "seo": {
+        "title": "Smart Irrigation: LoRaWAN Valve Controllers and Gateways",
+        "description": "LoRaWAN solenoid valve controllers and 4G gateways for drip irrigation: EU868, IP67, battery or solar powered. Price on request."
+      }
+    },
     "laser-equipment": {
       "name": "Laser Equipment",
       "short": "Laser cutting, welding, marking and cleaning equipment.",
@@ -741,6 +752,10 @@
       "storage": {
         "title": "Energy storage",
         "text": "Batteries for loads that run at night and on cloudy days."
+      },
+      "irrigation": {
+        "title": "Smart irrigation",
+        "text": "LoRaWAN equipment that controls valves by phone and soil sensor."
       }
     },
     "needs-title": "What we need to size your system",

@@ -29,6 +29,10 @@ const defaultState = {
             key: 'insulation-cleaning',
         },
         {
+            name: 'Smart Irrigation',
+            key: 'smart-irrigation',
+        },
+        {
             name: 'Laser Equipment',
             key: 'laser-equipment',
         }

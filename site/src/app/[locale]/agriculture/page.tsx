@@ -35,6 +35,7 @@ const PRODUCTS = [
   { key: "solar", href: "/solar-energy" },
   { key: "inverters", href: "/inverters" },
   { key: "storage", href: "/energy-storage" },
+  { key: "irrigation", href: "/smart-irrigation" },
 ] as const;
 
 export async function generateMetadata({
@@ -102,7 +103,7 @@ const Page = async () => {
       <h2 className="mt-12 text-2xl md:text-3xl font-black text-title dark:text-primary-foreground">
         {t("products-title")}
       </h2>
-      <div className="grid sm:grid-cols-3 gap-4 mt-6">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
         {PRODUCTS.map(({ key, href }) => (
           <Link
             key={key}
