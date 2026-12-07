@@ -2148,6 +2148,231 @@
         }
     },
     {
+        "_id": "793469ab-46cf-4b7a-9413-8fc9191f1932",
+        "config": {
+            "module": {
+                "name": "elcar",
+                "section": "smart-irrigation",
+                "action": "read"
+            },
+            "route": {
+                "path": "apps-elcar-products-smart-irrigation",
+                "i18n": {
+                    "path": "apps/elcar/products/smart-irrigation/index",
+                    "slug": {
+                        "az": "/elcar/smart-irrigation",
+                        "en": "/elcar/smart-irrigation",
+                        "ru": "/elcar/smart-irrigation"
+                    }
+                },
+                "redirect": {
+                    "type": null,
+                    "http": null,
+                    "to": null
+                },
+                "middleware": null,
+                "type": "dynamic",
+                "private": true,
+                "queries": [],
+                "group": "apps",
+                "parent": "d83bd135-f2cd-4671-8aae-192ea432c7fc",
+                "childPage": null
+            },
+            "content": {
+                "type": "dynamic"
+            }
+        },
+        "name": {
+            "az": "Ağıllı suvarma",
+            "en": "Smart irrigation",
+            "ru": "Умный полив"
+        },
+        "header": {
+            "menu": {
+                "display": false,
+                "subMenu": true,
+                "position": "top",
+                "icon": "mdiSprinklerVariant",
+                "color": "teal"
+            }
+        },
+        "body": {
+            "header": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ElcarProductsAddContent",
+                        "options": {
+                            "section": "smart-irrigation",
+                            "title": "Smart irrigation product"
+                        },
+                        "components": []
+                    }
+                ]
+            },
+            "wrapper": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ElcarProductsDataTable",
+                        "options": {
+                            "section": "smart-irrigation"
+                        },
+                        "components": []
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "_id": "ba9ea511-32a8-4bfa-ac61-c13c95b5e068",
+        "config": {
+            "module": {
+                "name": "elcar",
+                "section": "smart-irrigation",
+                "action": "update"
+            },
+            "route": {
+                "path": "apps-elcar-products-smart-irrigation-detail",
+                "i18n": {
+                    "path": "apps/elcar/products/smart-irrigation/_detail/index",
+                    "slug": {
+                        "az": "/elcar/smart-irrigation/:detail",
+                        "en": "/elcar/smart-irrigation/:detail",
+                        "ru": "/elcar/smart-irrigation/:detail"
+                    }
+                },
+                "redirect": {
+                    "type": null,
+                    "http": null,
+                    "to": null
+                },
+                "middleware": null,
+                "type": "dynamic",
+                "private": true,
+                "queries": [],
+                "group": "apps",
+                "parent": "d83bd135-f2cd-4671-8aae-192ea432c7fc",
+                "childPage": null
+            },
+            "content": {
+                "type": "dynamic"
+            }
+        },
+        "name": {
+            "az": "Redaktə et",
+            "en": "Edit",
+            "ru": "Редактировать"
+        },
+        "header": {
+            "menu": {
+                "display": false,
+                "subMenu": false,
+                "position": "top",
+                "icon": "mdiSprinklerVariant",
+                "color": "teal"
+            }
+        },
+        "body": {
+            "header": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ChangeContentLocale",
+                        "options": {},
+                        "components": []
+                    }
+                ]
+            },
+            "wrapper": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ElcarProductsForm",
+                        "options": {
+                            "section": "smart-irrigation"
+                        },
+                        "components": []
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "_id": "394b3392-0db3-4311-b5d3-3afeee188f4f",
+        "config": {
+            "module": {
+                "name": "elcar",
+                "section": "smart-irrigation",
+                "action": "create"
+            },
+            "route": {
+                "path": "apps-elcar-products-smart-irrigation-add",
+                "i18n": {
+                    "path": "apps/elcar/products/smart-irrigation/add/index",
+                    "slug": {
+                        "az": "/elcar/smart-irrigation/add",
+                        "en": "/elcar/smart-irrigation/add",
+                        "ru": "/elcar/smart-irrigation/add"
+                    }
+                },
+                "redirect": {
+                    "type": null,
+                    "http": null,
+                    "to": null
+                },
+                "middleware": null,
+                "type": "dynamic",
+                "private": true,
+                "queries": [],
+                "group": "apps",
+                "parent": "d83bd135-f2cd-4671-8aae-192ea432c7fc",
+                "childPage": null
+            },
+            "content": {
+                "type": "dynamic"
+            }
+        },
+        "name": {
+            "az": "Əlavə et",
+            "en": "Add new",
+            "ru": "Добавить новый"
+        },
+        "header": {
+            "menu": {
+                "display": false,
+                "subMenu": false,
+                "position": "top",
+                "icon": "mdiSprinklerVariant",
+                "color": "teal"
+            }
+        },
+        "body": {
+            "header": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ChangeContentLocale",
+                        "options": {},
+                        "components": []
+                    }
+                ]
+            },
+            "wrapper": {
+                "options": {},
+                "components": [
+                    {
+                        "uid": "ElcarProductsForm",
+                        "options": {
+                            "section": "smart-irrigation"
+                        },
+                        "components": []
+                    }
+                ]
+            }
+        }
+    },
+    {
         "_id": "0ad4533c-95c9-4862-88c6-2b9822c56595",
         "config": {
             "module": {

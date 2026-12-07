@@ -298,6 +298,17 @@
         "description": "CHAOTUO izolyasiya təmizləmə alətləri və DCT686 təmizləyici mayeləri: paylayıcı şkaflar, transformatorlar və yarımstansiya avadanlığı üçün."
       }
     },
+    "smart-irrigation": {
+      "name": "Ağıllı Suvarma",
+      "short": "LoRaWAN klapan kontrollerləri və şlüzlər: damcı suvarmanı telefondan və sensorla idarə etmək üçün.",
+      "title": "Ağıllı Suvarma: LoRaWAN Klapan Kontrollerləri və Şlüzlər",
+      "subtitle": "Mövcud damcı suvarma sistemini avtomatlaşdırmaq üçün avadanlıq: solenoid klapanları uzaqdan açıb-bağlayan kontrollerlər və onları internetə qoşan LoRaWAN şlüzləri. Hər layihə sahənin ölçüsünə, zona sayına və 4G siqnalına görə hazırlanır.",
+      "all-products": "Bütün Ağıllı Suvarma Avadanlığı",
+      "seo": {
+        "title": "Ağıllı Suvarma: LoRaWAN Klapan Kontrolleri və Şlüz",
+        "description": "Damcı suvarma üçün LoRaWAN solenoid klapan kontrollerləri və 4G şlüzlər: EU868, IP67, batareya və günəş paneli ilə. Qiymət sorğu ilə."
+      }
+    },
     "laser-equipment": {
       "name": "Lazer Avadanlıqları",
       "short": "Lazer kəsmə, qaynaq, markalama və təmizləmə avadanlıqları.",
@@ -741,6 +752,10 @@
       "storage": {
         "title": "Enerji saxlama",
         "text": "Gecə və buludlu günlərdə işləyən yüklər üçün batareyalar."
+      },
+      "irrigation": {
+        "title": "Ağıllı suvarma",
+        "text": "Klapanları telefondan və torpaq sensoru ilə idarə edən LoRaWAN avadanlığı."
       }
     },
     "needs-title": "Hesablama üçün bizə nə lazımdır",

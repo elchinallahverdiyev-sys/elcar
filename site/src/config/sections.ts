@@ -13,6 +13,7 @@ export const ENERGY_SECTIONS = [
   "energy-storage",
   "inverters",
   "insulation-cleaning",
+  "smart-irrigation",
   "laser-equipment",
 ] as const;
 
