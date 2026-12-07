@@ -16,6 +16,7 @@ import { Swiper as SwiperType } from "swiper/types";
 import { ProductType } from "@/types";
 import Link from "next/link";
 import { useLocale } from "next-intl";
+import { productPath } from "@/config/sections";
 
 const HeroSlider = ({
   data,
@@ -110,7 +111,7 @@ const HeroSlider = ({
                   <div className="flex items-center justify-between max-md:flex-col">
                     <LeftSide item={item} />
                     <div className="max-md:order-1 order-2 h-[450px] relative w-2/4 max-xl:w-[470px] max-xl:h-[325px] max-sm:h-[225px] max-sm:mb-8 max-sm:mt-[60px]">
-                      <Link href={`/${locale}/charging-stations/${item?.slug}`}>
+                      <Link href={`/${locale}${productPath(item.section, item.slug)}`}>
                         <Image
                           src={`${BASE_URL}/${item.image?.src}`}
                           alt={item.title}

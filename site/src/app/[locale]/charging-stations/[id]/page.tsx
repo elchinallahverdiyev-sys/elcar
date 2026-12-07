@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata, shareImageUrl } from "@/lib/seo";
-import { redirectToLocalizedSlug } from "@/lib/localizedSlug";
+import { redirectToLocalizedSlug, redirectToProductSection } from "@/lib/localizedSlug";
 import { SITE_URL } from "@/config/site";
 import Breadcrumb from "@/components/common/Breadcrumb";
 import { Roboto } from "next/font/google";
@@ -62,6 +62,7 @@ const Page = async ({ params }: { params: Params }) => {
     ENDPOINTS.products.detail.replace(":id", encodeURIComponent(id))
   );
   if (!product?.title) notFound();
+  redirectToProductSection(locale, "/charging-stations", product.section, product.slug);
   redirectToLocalizedSlug(locale, "/charging-stations", id, product.slug);
 
   const {

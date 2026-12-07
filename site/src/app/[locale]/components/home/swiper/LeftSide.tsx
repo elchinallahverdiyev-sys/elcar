@@ -9,6 +9,8 @@ import { extractTitlePrefix } from "@/lib/utils";
 import { useCartStore } from "@/lib/cartStore";
 import { useDrawerStore } from "@/lib/drawerStore";
 import CheckCart from "../../icons/CheckCart";
+import { isEnergySection, productPath } from "@/config/sections";
+import { formatCharacteristicValue } from "@/lib/characteristicValue";
 
 const roboto = Roboto({
   subsets: ["latin"],
@@ -17,6 +19,15 @@ const roboto = Roboto({
 
 const LeftSide = ({ item }: { item: ProductType }) => {
   const t = useTranslations("hero");
+  const tRoot = useTranslations();
+
+  // Enerji bölmələrində şarj stansiyası açarları yoxdur: məhsul kartındakı kimi
+  // ilk qrupun ilk 3 görünən xüsusiyyəti göstərilir
+  const energySpecs = isEnergySection(item.section)
+    ? (item.characteristicGroups?.[0]?.characteristics ?? [])
+        .filter((c) => c.name && c.value !== "" && c.value != null && c.visible !== false)
+        .slice(0, 3)
+    : null;
 
   const findCharacteristic = (name: string) => {
     for (const group of item.characteristicGroups || []) {
@@ -69,6 +80,22 @@ const LeftSide = ({ item }: { item: ProductType }) => {
         </div>
 
         <ul className="flex justify-between gap-4 max-w-[60%] max-xs:grid max-xs:grid-cols-2 max-xs:gap-2">
+          {energySpecs ? (
+            energySpecs.map((c, i) => (
+              <li key={i} className="text-[12px] tracking-[0.4px] mb-1 leading-4">
+                <p className="flex flex-col gap-1">
+                  <span>{c.name}</span>
+                  <span className="leading-5 font-bold">
+                    {formatCharacteristicValue(c.value, {
+                      yes: tRoot("compare.yes"),
+                      no: tRoot("compare.no"),
+                    })}
+                  </span>
+                </p>
+              </li>
+            ))
+          ) : (
+          <>
           <li className="text-[12px] tracking-[0.4px] mb-1 leading-4">
             <p className="flex flex-col gap-1">
               <span>{t("sub-category.output")}</span>
@@ -91,6 +118,8 @@ const LeftSide = ({ item }: { item: ProductType }) => {
               </span>
             </p>
           </li>
+          </>
+          )}
           {/* Reytinq yalnız real rəy olduqda göstərilir (ProductItem ilə eyni qayda) */}
           {Number(item?.reviewCount) > 0 && (
             <li className="text-[12px] tracking-[0.4px] mb-1 leading-4">
@@ -128,7 +157,7 @@ const LeftSide = ({ item }: { item: ProductType }) => {
             {t("buttons.buy")}
           </button>
           <Link
-            href={`/${locale}/charging-stations/${item?.slug}`}
+            href={`/${locale}${productPath(item.section, item.slug)}`}
             className="text-elcar focused text-sm px-4 py-2 flex items-center gap-2 max-xs:px-2 max-xs:py-1 dark:text-primary-foreground"
           >
             {t("buttons.see")}

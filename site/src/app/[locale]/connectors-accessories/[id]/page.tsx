@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata, shareImageUrl } from "@/lib/seo";
-import { redirectToLocalizedSlug } from "@/lib/localizedSlug";
+import { redirectToLocalizedSlug, redirectToProductSection } from "@/lib/localizedSlug";
 import { SITE_URL } from "@/config/site";
 import type { ProductType } from "@/types";
 import Breadcrumb from "@/components/common/Breadcrumb";
@@ -56,6 +56,7 @@ const Page = async ({ params }: { params: Params }) => {
     ENDPOINTS.products.detail.replace(":id", encodeURIComponent(id))
   );
   if (!product?.title) notFound();
+  redirectToProductSection(locale, "/connectors-accessories", product.section, product.slug);
   redirectToLocalizedSlug(locale, "/connectors-accessories", id, product.slug);
 
   const {
