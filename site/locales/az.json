@@ -666,5 +666,90 @@
         ]
       }
     }
+  },
+  "agriculture": {
+    "title": "Kənd Təsərrüfatı üçün Günəş Enerjisi",
+    "subtitle": "Suvarma, istixana, ferma və soyuducu anbar kimi təsərrüfat işləri üçün günəş panelləri, invertorlar və enerji saxlama sistemləri. Hər layihə obyektin yükünə və şəbəkənin vəziyyətinə görə hesablanır.",
+    "seo": {
+      "title": "Kənd Təsərrüfatı üçün Günəş Panelləri: Suvarma, İstixana, Ferma",
+      "description": "Suvarma nasosları, istixanalar, fermalar, soyuducu anbarlar və şəbəkədən uzaq sahələr üçün günəş enerjisi sistemləri. Panel, invertor və batareya seçimi, layihə və quraşdırma."
+    },
+    "areas-title": "Harada işlədilir",
+    "areas": {
+      "irrigation": {
+        "title": "Suvarma",
+        "text": "Quyu və su nasosları, damcı suvarma sistemləri. Nasos gündüz, günəşin ən güclü olduğu saatlarda işləyir."
+      },
+      "greenhouse": {
+        "title": "İstixanalar",
+        "text": "Ventilyasiya, suvarma, işıqlandırma və iqlim avtomatikası."
+      },
+      "cold-storage": {
+        "title": "Soyuducu anbarlar",
+        "text": "Meyvə və tərəvəzin saxlanması. Soyutma ehtiyacı yayda, günəş enerjisinin çox olduğu vaxtda artır."
+      },
+      "livestock": {
+        "title": "Heyvandarlıq fermaları",
+        "text": "Sağım aparatları, süd soyuducusu, su təchizatı, işıqlandırma və ventilyasiya."
+      },
+      "poultry": {
+        "title": "Quşçuluq",
+        "text": "İşıqlandırma rejimi, ventilyasiya və isitmə nəzarəti. Gecə işləyən yüklər üçün batareya lazımdır."
+      },
+      "fish": {
+        "title": "Balıqçılıq",
+        "text": "Hovuzlarda suya hava verən nasoslar (aerasiya) və su dövriyyəsi."
+      },
+      "off-grid": {
+        "title": "Şəbəkədən uzaq sahələr",
+        "text": "Elektrik xətti olmayan və ya zəif olan yerlərdə avtonom sistem. Generatoru əvəz edə və ya iş saatını azalda bilər."
+      },
+      "agrivoltaics": {
+        "title": "Aqrovoltaika",
+        "text": "Panellər bitkilərin üzərində yüksək konstruksiyada quraşdırılır, altında əkin davam edir. Ayrıca layihə tələb edir."
+      },
+      "processing": {
+        "title": "Emal və qablaşdırma",
+        "text": "Çeşidləmə, qablaşdırma və qurutma xətlərinin elektrik təchizatı."
+      }
+    },
+    "reasons-title": "Nəyə görə kənd təsərrüfatına uyğundur",
+    "reasons": {
+      "season": {
+        "title": "Ehtiyac və günəş eyni vaxtdadır",
+        "text": "Suvarma və soyutma ehtiyacı yayda artır, günəş panelləri də ən çox enerjini bu vaxt verir."
+      },
+      "remote": {
+        "title": "Uzaq sahələr",
+        "text": "Elektrik xəttinin çəkilməsi baha başa gələn yerlərdə enerji yerində istehsal olunur."
+      },
+      "fuel": {
+        "title": "Daha az yanacaq",
+        "text": "Dizel generatorla işləyən obyektlərdə yanacaq sərfini və generatorun iş saatını azaltmağa kömək edir."
+      }
+    },
+    "products-title": "Lazım olan avadanlıq",
+    "products": {
+      "solar": {
+        "title": "Günəş panelləri",
+        "text": "Sistemin enerji mənbəyi. Güc və say yükə görə hesablanır."
+      },
+      "inverters": {
+        "title": "İnvertorlar",
+        "text": "Panellərin enerjisini avadanlıq üçün çevirir. Şəbəkə, avtonom və hibrid növləri var."
+      },
+      "storage": {
+        "title": "Enerji saxlama",
+        "text": "Gecə və buludlu günlərdə işləyən yüklər üçün batareyalar."
+      }
+    },
+    "needs-title": "Hesablama üçün bizə nə lazımdır",
+    "needs": {
+      "location": "Obyektin yeri və panellər üçün boş sahə və ya dam",
+      "loads": "Qoşulacaq avadanlıq: nasos, soyuducu, ventilyator və s., gücləri ilə",
+      "hours": "Avadanlığın gündə neçə saat və hansı aylarda işlədiyi",
+      "grid": "Şəbəkə varmı, yoxsa generator işlədilir"
+    },
+    "needs-note": "Qənaət və geri qaytarılma müddəti hər obyektdə fərqlidir, ona görə ümumi rəqəm vermirik. Məlumatları göndərin, obyektiniz üçün hesablayaq."
   }
 }

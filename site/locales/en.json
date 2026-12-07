@@ -666,5 +666,90 @@
         ]
       }
     }
+  },
+  "agriculture": {
+    "title": "Solar Energy for Agriculture",
+    "subtitle": "Solar panels, inverters and energy storage for farm work such as irrigation, greenhouses, livestock farms and cold storage. Each project is sized to the site's loads and grid situation.",
+    "seo": {
+      "title": "Solar Panels for Agriculture: Irrigation, Greenhouses, Farms",
+      "description": "Solar energy systems for irrigation pumps, greenhouses, farms, cold storage and off-grid sites. Selection of panels, inverters and batteries, design and installation."
+    },
+    "areas-title": "Where it is used",
+    "areas": {
+      "irrigation": {
+        "title": "Irrigation",
+        "text": "Well and water pumps, drip irrigation. Pumps run during the day, when the sun is strongest."
+      },
+      "greenhouse": {
+        "title": "Greenhouses",
+        "text": "Ventilation, irrigation, lighting and climate control."
+      },
+      "cold-storage": {
+        "title": "Cold storage",
+        "text": "Storing fruit and vegetables. Cooling demand rises in summer, when solar output is high."
+      },
+      "livestock": {
+        "title": "Livestock farms",
+        "text": "Milking machines, milk cooling, water supply, lighting and ventilation."
+      },
+      "poultry": {
+        "title": "Poultry",
+        "text": "Lighting schedules, ventilation and heating control. Loads that run at night need a battery."
+      },
+      "fish": {
+        "title": "Fish farming",
+        "text": "Aeration pumps and water circulation in ponds."
+      },
+      "off-grid": {
+        "title": "Off-grid sites",
+        "text": "A stand-alone system where there is no power line or the supply is weak. It can replace a generator or reduce its running hours."
+      },
+      "agrivoltaics": {
+        "title": "Agrivoltaics",
+        "text": "Panels are mounted high above crops so farming continues underneath. Requires a separate design."
+      },
+      "processing": {
+        "title": "Processing and packing",
+        "text": "Power supply for sorting, packing and drying lines."
+      }
+    },
+    "reasons-title": "Why it suits agriculture",
+    "reasons": {
+      "season": {
+        "title": "Demand matches the sun",
+        "text": "Irrigation and cooling needs rise in summer, when solar panels produce the most energy."
+      },
+      "remote": {
+        "title": "Remote sites",
+        "text": "Where running a power line is expensive, energy is produced on site."
+      },
+      "fuel": {
+        "title": "Less fuel",
+        "text": "At sites that run on diesel generators, it helps cut fuel use and generator running hours."
+      }
+    },
+    "products-title": "Equipment you need",
+    "products": {
+      "solar": {
+        "title": "Solar panels",
+        "text": "The system's energy source. Power and quantity are sized to the load."
+      },
+      "inverters": {
+        "title": "Inverters",
+        "text": "Convert the panels' energy for your equipment. On-grid, off-grid and hybrid types."
+      },
+      "storage": {
+        "title": "Energy storage",
+        "text": "Batteries for loads that run at night and on cloudy days."
+      }
+    },
+    "needs-title": "What we need to size your system",
+    "needs": {
+      "location": "Site location and free land or roof area for the panels",
+      "loads": "Equipment to be powered: pumps, coolers, fans and so on, with their power ratings",
+      "hours": "How many hours a day and in which months the equipment runs",
+      "grid": "Whether there is a grid connection or a generator is used"
+    },
+    "needs-note": "Savings and payback differ for every site, so we do not quote a general figure. Send us the details and we will calculate for your site."
   }
 }
