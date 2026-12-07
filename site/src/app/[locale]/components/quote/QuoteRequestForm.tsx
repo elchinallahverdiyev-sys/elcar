@@ -20,7 +20,13 @@ const OBJECTS = ["home", "business", "industry", "other"] as const;
  * ona görə müştəriyə göstərilmir; pəncərədəki düymə WhatsApp bloklananda lazımdır.
  * `summary` (məs. hesablayıcının nəticəsi) mesajın sonuna əlavə olunur.
  */
-const QuoteRequestForm = ({ summary }: { summary?: string }) => {
+const QuoteRequestForm = ({
+  summary,
+  defaultObject = "home",
+}: {
+  summary?: string;
+  defaultObject?: (typeof OBJECTS)[number];
+}) => {
   const t = useTranslations("quote");
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -48,7 +54,7 @@ const QuoteRequestForm = ({ summary }: { summary?: string }) => {
     reset,
   } = useForm<FormData>({
     resolver: zodResolver(schema),
-    defaultValues: { object: "home" },
+    defaultValues: { object: defaultObject },
   });
 
   const onSubmit = async (data: FormData) => {
@@ -135,7 +141,7 @@ const QuoteRequestForm = ({ summary }: { summary?: string }) => {
           label={t("object")}
           size="small"
           fullWidth
-          defaultValue="home"
+          defaultValue={defaultObject}
           {...register("object")}
           sx={fieldSx}
         >
