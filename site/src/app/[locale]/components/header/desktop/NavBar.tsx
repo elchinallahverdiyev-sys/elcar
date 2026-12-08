@@ -35,6 +35,18 @@ const NavBar: React.FC<NavBarProps> = ({ locale }) => {
     return false;
   };
 
+  /** Alt menyuda yalnız ən dəqiq uyğun gələn bənd seçilir (/agriculture və /agriculture/subsidies) */
+  const activeSubHref = (item: NavigationItem): string | undefined => {
+    const pathWithoutLocale = currentPath.replace(`/${locale}`, "") || "/";
+    return item.subItems
+      ?.filter(
+        (sub) =>
+          pathWithoutLocale === sub.href ||
+          pathWithoutLocale.startsWith(`${sub.href}/`)
+      )
+      .sort((a, b) => b.href.length - a.href.length)[0]?.href;
+  };
+
   const renderNavItem = (item: NavigationItem) => (
     <li
       key={item.href}
@@ -80,7 +92,7 @@ const NavBar: React.FC<NavBarProps> = ({ locale }) => {
               key={subItem.href}
               href={`/${locale}${subItem.href}`}
               className={`block px-4 py-2 text-sm text-gray-700 dark:text-primary-foreground dark:hover:bg-card dark:hover:text-primary-foreground ${
-                isItemActive(subItem)
+                activeSubHref(item) === subItem.href
                   ? "bg-blue-500 text-white"
                   : "hover:bg-gray-100"
               }`}
@@ -94,7 +106,7 @@ const NavBar: React.FC<NavBarProps> = ({ locale }) => {
   );
 
   return (
-    <nav className="hidden lg:block">
+    <nav className="hidden xl:block">
       <ul className="flex space-x-1 max-lg:space-x-0">
         {(navigation[locale as "az" | "en" | "ru"] as NavigationItems).map(
           (item) => renderNavItem(item)
