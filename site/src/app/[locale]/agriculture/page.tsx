@@ -56,6 +56,7 @@ export async function generateMetadata({
 
 const Page = async () => {
   const t = await getTranslations("agriculture");
+  const tSub = await getTranslations("subsidies");
 
   return (
     <section className="container max-lg:max-w-[90%] mt-20 mb-10">
@@ -66,6 +67,18 @@ const Page = async () => {
       <p className="mt-4 max-w-3xl text-subtitle text-sm md:text-base dark:text-secondary-foreground">
         {t("subtitle")}
       </p>
+
+      <Link
+        href="/agriculture/subsidies"
+        className="mt-6 flex flex-wrap items-center justify-between gap-3 max-w-4xl border-l-4 border-elcar bg-elcar-opacity p-4 hover:opacity-90 transition-opacity dark:bg-popover"
+      >
+        <span className="font-black text-title dark:text-primary-foreground">
+          {tSub("agri-banner")}
+        </span>
+        <span className="text-sm font-bold text-elcar underline dark:text-primary-foreground">
+          {tSub("agri-banner-link")} →
+        </span>
+      </Link>
 
       <h2 className="mt-12 text-2xl md:text-3xl font-black text-title dark:text-primary-foreground">
         {t("areas-title")}
