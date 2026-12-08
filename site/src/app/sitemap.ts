@@ -20,6 +20,7 @@ const STATIC_PATHS = [
   ...ENERGY_SECTIONS.map((section) => `/${section}`),
   "/solar-calculator",
   "/agriculture",
+  "/agriculture/subsidies",
   "/charger-guide",
   "/services",
   "/careers",

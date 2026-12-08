@@ -766,5 +766,124 @@
       "grid": "Whether there is a grid connection or a generator is used"
     },
     "needs-note": "Savings and payback differ for every site, so we do not quote a general figure. Send us the details and we will calculate for your site."
+  },
+  "subsidies": {
+    "seo": {
+      "title": "State subsidies for farmers in Azerbaijan: solar panels and irrigation (50–60%)",
+      "description": "50–60% state concessions for agricultural solar panels, solar systems at artesian wells and drip irrigation in Azerbaijan. Rates, conditions, documents and how to apply."
+    },
+    "title": "State subsidies for farmers",
+    "subtitle": "The state pays 50–60% of the cost of solar panels used in agricultural production and of modern irrigation systems. This page sums up which equipment qualifies, how much is covered, how to apply and which documents are needed.",
+    "updated": "Information as of December 2026.",
+    "notice": "Rates are based on the Agrarian Subsidy Council decisions of September 2026 and announcements by the Ministry of Agriculture. Concessions are granted by the Agrarian Credit and Development Agency (AKİA); exact terms are confirmed by AKİA and the partner bank when you apply. ELCAR is not a government body — we help you choose the equipment, prepare the documents and install the system.",
+    "rates-title": "Concession rates",
+    "rates-head": {
+      "item": "Equipment",
+      "rate": "State share",
+      "status": "Status",
+      "product": "Products"
+    },
+    "rates": {
+      "solar": {
+        "item": "Solar panels used in agricultural production",
+        "rate": "up to 50%",
+        "status": "In force"
+      },
+      "artesian": {
+        "item": "Solar panels at artesian wells and other agricultural sites",
+        "rate": "50%",
+        "status": "From 1 January 2027"
+      },
+      "drip": {
+        "item": "Drip irrigation systems",
+        "rate": "60% locally made, 50% imported",
+        "status": "In force"
+      },
+      "sprinkler": {
+        "item": "Pivot, sprinkler and hose-reel irrigation systems",
+        "rate": "40% (classic scheme)",
+        "status": "2026 rate to be confirmed"
+      }
+    },
+    "view-products": "View",
+    "artesian-title": "Solar pump for artesian wells — 50% concession from 2027",
+    "artesian-text": "According to the Ministry of Agriculture, from 1 January 2027 a 50% state concession will apply to installing solar panels at agricultural sites, mainly artesian wells. Send us the well depth, pump power and area — we will size the system now so you are ready when the concession starts.",
+    "artesian-note": "Whether inverters, pumps and batteries are covered by this concession has not been officially announced yet.",
+    "artesian-cta": "Request a calculation",
+    "steps-title": "How it works",
+    "steps": {
+      "choose": {
+        "title": "We size the system",
+        "text": "We study the site, water source and loads, then calculate the panels, inverter and irrigation system."
+      },
+      "pay": {
+        "title": "Down payment",
+        "text": "Under the classic scheme the farmer pays at least 20% of the cost up front."
+      },
+      "state": {
+        "title": "State share",
+        "text": "AKİA pays the concession part (40–60%) — the farmer does not pay this amount."
+      },
+      "credit": {
+        "title": "The rest",
+        "text": "The remaining amount can be financed with a concessional loan of up to 5 years through an AKİA partner bank or leasing company; part of the interest is subsidised by the state."
+      }
+    },
+    "docs-title": "Documents you need",
+    "docs-farmer-title": "Prepared by the farmer",
+    "docs-farmer": {
+      "id": "ID card and tax ID (for companies: charter and registry extract)",
+      "land": "Land ownership or lease document",
+      "map": "For irrigation: a technological map with field size and address",
+      "payment": "Down payment receipt and insurance documents",
+      "ektis": "Registration in the Electronic Agriculture Information System (EKTİS)"
+    },
+    "docs-elcar-title": "Provided by ELCAR",
+    "docs-elcar": {
+      "contract": "Sales contract",
+      "spec": "Technical specification of the equipment",
+      "warranty": "Supplier's technical warranty",
+      "customs": "Customs declaration, invoice and packing list (for imported equipment)"
+    },
+    "docs-note": "The list follows the one on the AKİA website and may be adjusted by the bank.",
+    "crop-title": "Extra crop subsidy for modern irrigation",
+    "crop-text": "On top of the equipment concession, crop subsidies are higher for fields under modern irrigation. They are paid every year based on a declaration in EKTİS.",
+    "crop": {
+      "wheat": "Wheat (22 specialised districts): AZN 400/ha under modern irrigation — twice the rate for traditional irrigation",
+      "cotton": "Cotton: AZN 300/t with drip, AZN 215/t with pivot and sprinkler, AZN 200/t with traditional irrigation"
+    },
+    "other-title": "Wind turbines and batteries",
+    "other-text": "No dedicated agricultural concession has been announced yet for wind turbines or energy storage. This equipment can be bought with a bank loan — we will help you find the right option for your project.",
+    "faq-title": "Frequently asked questions",
+    "faq": {
+      "who": {
+        "q": "Who can use the concession?",
+        "a": "Individuals and companies engaged in agriculture. The equipment must be used in agricultural production. Exact criteria are set by AKİA and the partner bank."
+      },
+      "when": {
+        "q": "When does the concession for solar panels at artesian wells start?",
+        "a": "According to the Ministry, from 1 January 2027. The project can be prepared now."
+      },
+      "price": {
+        "q": "Which price is the concession based on?",
+        "a": "For imported equipment, the customs value; for locally made equipment, the appraised value. If the sale price is higher, the buyer pays the difference."
+      },
+      "both": {
+        "q": "Can I get both the equipment concession and the crop subsidy?",
+        "a": "Yes, they are separate: the equipment concession applies at purchase, while the crop subsidy is paid every year for the cultivated area."
+      }
+    },
+    "sources-title": "Official sources",
+    "sources": {
+      "azertag": "AZERTAC: Concessions for machinery, irrigation and green energy increased (07.09.2026, in Azerbaijani)",
+      "artesian": "AZERTAC: 50% concession for solar panels at artesian wells (07.10.2026, in Azerbaijani)",
+      "akia": "Agrarian Credit and Development Agency — financing equipment purchases",
+      "docs": "AKİA — required documents",
+      "banks": "AKİA — partner credit institutions"
+    },
+    "agri-banner": "50–60% state concession for solar panels and irrigation",
+    "agri-banner-link": "See the terms",
+    "other-wind": "Wind energy",
+    "other-storage": "Energy storage"
   }
 }

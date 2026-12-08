@@ -766,5 +766,124 @@
       "grid": "Şəbəkə varmı, yoxsa generator işlədilir"
     },
     "needs-note": "Qənaət və geri qaytarılma müddəti hər obyektdə fərqlidir, ona görə ümumi rəqəm vermirik. Məlumatları göndərin, obyektiniz üçün hesablayaq."
+  },
+  "subsidies": {
+    "seo": {
+      "title": "Fermerlər üçün dövlət güzəştləri: günəş panelləri və suvarma (50–60%)",
+      "description": "Aqrar günəş panellərinə, artezian quyularında günəş sistemlərinə və damcı suvarmaya 50–60% dövlət güzəşti. Faizlər, şərtlər, sənədlər və müraciət qaydası."
+    },
+    "title": "Fermerlər üçün dövlət güzəştləri",
+    "subtitle": "Dövlət aqrar istehsalda istifadə olunan günəş panellərinin və müasir suvarma sistemlərinin dəyərinin 50–60%-ni ödəyir. Bu səhifədə hansı avadanlığa nə qədər güzəşt düşdüyü, müraciətin necə edildiyi və hansı sənədlərin lazım olduğu toplanıb.",
+    "updated": "Məlumat 2026-cı ilin dekabr ayına aktualdır.",
+    "notice": "Faizlər Aqrar Subsidiya Şurasının 2026-cı il sentyabr qərarları və Kənd Təsərrüfatı Nazirliyinin açıqlamaları əsasında verilib. Güzəşti Aqrar Kredit və İnkişaf Agentliyi (AKİA) təyin edir; dəqiq şərtlər müraciət zamanı AKİA və müvəkkil bank tərəfindən təsdiqlənir. ELCAR dövlət qurumu deyil — biz avadanlığı seçməyə, sənədləri hazırlamağa və quraşdırmağa kömək edirik.",
+    "rates-title": "Güzəşt faizləri",
+    "rates-head": {
+      "item": "Avadanlıq",
+      "rate": "Dövlət payı",
+      "status": "Vəziyyət",
+      "product": "Məhsullar"
+    },
+    "rates": {
+      "solar": {
+        "item": "Aqrar istehsalda istifadə olunan günəş panelləri",
+        "rate": "50%-ə qədər",
+        "status": "Qüvvədədir"
+      },
+      "artesian": {
+        "item": "Artezian quyularında və digər aqrar obyektlərdə günəş panellərinin quraşdırılması",
+        "rate": "50%",
+        "status": "1 yanvar 2027-dən"
+      },
+      "drip": {
+        "item": "Damcı suvarma sistemləri",
+        "rate": "60% yerli istehsal, 50% idxal",
+        "status": "Qüvvədədir"
+      },
+      "sprinkler": {
+        "item": "Pivot, yağış (sprinkler) və baraban suvarma sistemləri",
+        "rate": "40% (klassik sxem)",
+        "status": "2026 faizi dəqiqləşdirilir"
+      }
+    },
+    "view-products": "Bax",
+    "artesian-title": "Artezian quyusu üçün günəş nasosu — 2027-dən 50% güzəşt",
+    "artesian-text": "Kənd Təsərrüfatı Nazirliyinin açıqlamasına görə, 1 yanvar 2027-ci ildən kənd təsərrüfatı obyektlərində, əsasən artezian quyularında günəş panellərinin quraşdırılmasına 50% dövlət güzəşti tətbiq olunacaq. Quyunun dərinliyini, nasosun gücünü və sahəni yazın — sistemi indidən hesablayaq ki, güzəşt başlayanda gecikməyəsiniz.",
+    "artesian-note": "İnvertor, nasos və akkumulyatorun bu güzəştə daxil olub-olmadığı hələ rəsmi olaraq açıqlanmayıb.",
+    "artesian-cta": "Hesablama istə",
+    "steps-title": "Necə işləyir",
+    "steps": {
+      "choose": {
+        "title": "Sistemi seçirik",
+        "text": "Sahəni, su mənbəyini və yükü öyrənib panel, invertor və suvarma sistemini hesablayırıq."
+      },
+      "pay": {
+        "title": "İlkin ödəniş",
+        "text": "Klassik sxemdə fermer dəyərin ən azı 20%-ni ilkin ödəniş kimi verir."
+      },
+      "state": {
+        "title": "Dövlət payı",
+        "text": "Güzəşt hissəsini (40–60%) AKİA ödəyir — fermer bu məbləği ödəmir."
+      },
+      "credit": {
+        "title": "Qalan hissə",
+        "text": "Qalan məbləğ AKİA-nın müvəkkil bankı və ya lizinq şirkəti vasitəsilə 5 ilədək güzəştli kreditlə ödənilə bilər; faizin bir hissəsini dövlət subsidiyalaşdırır."
+      }
+    },
+    "docs-title": "Hansı sənədlər lazımdır",
+    "docs-farmer-title": "Fermer hazırlayır",
+    "docs-farmer": {
+      "id": "Şəxsiyyət vəsiqəsi və VÖEN (şirkət üçün nizamnamə və reyestrdən çıxarış)",
+      "land": "Torpaq sahəsinə dair sənəd",
+      "map": "Suvarma üçün sahənin ölçüləri və ünvanı ilə texnoloji xəritə",
+      "payment": "İlkin ödəniş qəbzi və sığorta sənədləri",
+      "ektis": "Elektron Kənd Təsərrüfatı İnformasiya Sistemində (EKTİS) qeydiyyat"
+    },
+    "docs-elcar-title": "ELCAR təqdim edir",
+    "docs-elcar": {
+      "contract": "Alqı-satqı müqaviləsi",
+      "spec": "Avadanlığın texniki xüsusiyyətləri",
+      "warranty": "Təchizatçının texniki zəmanəti",
+      "customs": "Gömrük bəyannaməsi, invoys və qablaşdırma siyahısı (idxal avadanlığı üçün)"
+    },
+    "docs-note": "Sənəd siyahısı AKİA-nın saytındakı siyahıya əsaslanır və bank tərəfindən dəyişdirilə bilər.",
+    "crop-title": "Müasir suvarmaya görə əlavə əkin subsidiyası",
+    "crop-text": "Avadanlıq güzəştindən əlavə, müasir suvarma ilə becərilən sahələrə görə əkin subsidiyası da artırılıb. Bu ödəniş hər il EKTİS-də bəyannamə əsasında verilir.",
+    "crop": {
+      "wheat": "Buğda (22 ixtisaslaşmış rayonda): müasir suvarmada 400 AZN/ha — ənənəvi suvarmadan 2 dəfə çox",
+      "cotton": "Pambıq: damcı suvarmada 300 AZN/ton, pivot və sprinklerdə 215 AZN/ton, ənənəvi suvarmada 200 AZN/ton"
+    },
+    "other-title": "Külək turbinləri və akkumulyatorlar",
+    "other-text": "Külək turbinləri və enerji saxlama sistemləri üçün ayrıca aqrar güzəşt hələ elan olunmayıb. Bu avadanlıqları bank krediti ilə almaq mümkündür — layihəyə uyğun variantı birlikdə seçək.",
+    "faq-title": "Tez-tez verilən suallar",
+    "faq": {
+      "who": {
+        "q": "Güzəştdən kim istifadə edə bilər?",
+        "a": "Kənd təsərrüfatı ilə məşğul olan fiziki və hüquqi şəxslər. Avadanlıq aqrar istehsalda istifadə olunmalıdır. Dəqiq meyarları AKİA və müvəkkil bank müəyyən edir."
+      },
+      "when": {
+        "q": "Artezian quyusunda günəş paneli güzəşti nə vaxt başlayır?",
+        "a": "Nazirliyin açıqlamasına görə, 1 yanvar 2027-ci ildən. Layihəni indidən hazırlamaq olar."
+      },
+      "price": {
+        "q": "Güzəşt hansı qiymətdən hesablanır?",
+        "a": "İdxal avadanlığında gömrük dəyərindən, yerli avadanlıqda isə qiymətləndirmə dəyərindən. Satış qiyməti bu dəyərdən yüksək olarsa, fərqi alıcı ödəyir."
+      },
+      "both": {
+        "q": "Həm avadanlıq güzəşti, həm də əkin subsidiyası almaq olar?",
+        "a": "Bəli, bunlar ayrı mexanizmlərdir: avadanlıq güzəşti alış zamanı, əkin subsidiyası isə hər il becərilən sahəyə görə verilir."
+      }
+    },
+    "sources-title": "Rəsmi mənbələr",
+    "sources": {
+      "azertag": "AZƏRTAC: Texnika, suvarma və yaşıl enerjiyə güzəştlər artırılır (07.09.2026)",
+      "artesian": "AZƏRTAC: Artezian quyularında günəş panellərinə 50% güzəşt (07.10.2026)",
+      "akia": "Aqrar Kredit və İnkişaf Agentliyi — texnika alışının maliyyələşdirilməsi",
+      "docs": "AKİA — tələb olunan sənədlər",
+      "banks": "AKİA — müvəkkil kredit təşkilatları"
+    },
+    "agri-banner": "Günəş panellərinə və suvarmaya 50–60% dövlət güzəşti",
+    "agri-banner-link": "Şərtlərə bax",
+    "other-wind": "Külək enerjisi",
+    "other-storage": "Enerji saxlama"
   }
 }
